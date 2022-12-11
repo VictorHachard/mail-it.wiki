@@ -1,4 +1,4 @@
-# Running as a linux service
+## systemd
 
 Create the `mail-it.service` file in the `/etc/systemd/system/` directory:
 
